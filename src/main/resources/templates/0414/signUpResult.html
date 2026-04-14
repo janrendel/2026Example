@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>signUp</title>
+</head>
+<body>
+    <h3>회원가입 결과</h3>
+        <p>아이디 : <span th:text="${member.id}"></span></p>
+        <p>비밀번호 :<span th:text="${Member.passwd}"></span></p>
+        <p>거주지 :<span th:city="${member.city}"></span></p>
+        <p>성별 :<span th:sex="${member.sex}"></span></p>
+        <p>취미 :<span th:each="hobby : ${member.hobby}" th:text="${hobby} + '|'"></span> </p>
+</body>
+</html>
